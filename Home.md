@@ -6,14 +6,13 @@ _Welcome to our team (CMPUT301W22T05) wiki!_
 # Team Introduction
 | CCID      |  Github Username   |
 |-----------|-----------|
-|zwnathoo||
-|gemmary|GemmaryChang|         
-|ssoundar||
-|rtabraha||
-|aswu||
-|ncw1||
+|zwnathoo|[Zachary N](https://github.com/orgs/CMPUT301W23T15/people/thenack)|
+|gemmary|[GemmaryChang](https://github.com/orgs/CMPUT301W23T15/people/GemmaryChang)|         
+|ssoundar|[sarveshXrajan](https://github.com/orgs/CMPUT301W23T15/people/sarveshXrajan)|
+|rtabraha|[Rahul Abraham](https://github.com/orgs/CMPUT301W23T15/people/Raffle703)|
+|aswu|[AlvinSenWu](https://github.com/orgs/CMPUT301W23T15/people/AlvinSenWu)|
+|ncw1|[Eoljjang](https://github.com/orgs/CMPUT301W23T15/people/Eoljjang)|
 
-[click here to check ccid]
 ***
 # Team Meetings and Sprint Planning
 
