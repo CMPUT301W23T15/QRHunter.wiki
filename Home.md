@@ -30,7 +30,7 @@ _Welcome to our team (CMPUT301W22T05) wiki!_
 ## Project Part2 - Preparation
 1. [Product backlog]
 2. [User Interface  and Storyboard Sequences]
-3. [CRC Cards]
+3. [CRC Cards](https://github.com/CMPUT301W23T15/QRHunter/wiki/Part-2:-CRC-Cards)
 ## Project Part3 - Half Way
 
 ## Project Part4 - Final Checkpoint
