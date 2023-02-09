@@ -24,8 +24,8 @@ _Welcome to our team (CMPUT301W22T05) wiki!_
 ## Project Part1
 1. Assigned team name: CMPUT301W23T15
 2. Class project name: QRHunter
-3. Make [a public git reporsitory] (https://github.com/CMPUT301W23T15/QRHunter) that is accessible at all times to team members, the TAs, and the instructor via GitHub
-4. Create a [team.txt] file about our old repo in doc/
+3. Make a public git repository (https://github.com/CMPUT301W23T15/QRHunter) that is accessible at all times to team members, the TAs, and the instructor via GitHub
+4. Create a team.txt file about our old repo in doc/
 5. Send our URL to our course instructor
 ## Project Part2 - Preparation
 1. [Product backlog]
