@@ -11,7 +11,7 @@
 * Nathan and Sarvesh were tasked with storyboarding
 * Gemmary and Zachery were tasked with designing CRC
 * Jacob and Alvin were tasked with designing product backlog
-All were tasked with setting up and using the github repository
+* All were tasked with setting up and using the github repository
 # Discussion
 * Discuss the general idea of the project
 * Use Discord to communicate with each other
