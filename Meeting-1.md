@@ -1,6 +1,6 @@
 [Home page](https://github.com/CMPUT301W23T15/QRHunter/wiki)
 # Attendence
-* Zachery
+* Zachary
 * Alvin
 * Gemmary
 * Nathan
