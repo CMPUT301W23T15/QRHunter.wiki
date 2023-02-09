@@ -15,6 +15,7 @@ _Welcome to our team (CMPUT301W22T05) wiki!_
 
 ***
 # Team Meetings and Sprint Planning
+1.[Meeting 1](https://github.com/CMPUT301W23T15/QRHunter/wiki/Meeting-1)
 
 ***
 # Project Milestones
