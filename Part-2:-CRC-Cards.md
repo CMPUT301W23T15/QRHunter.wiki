@@ -24,6 +24,20 @@
 |check other players' PlayerProfile|
 |comment on Scannablecode of other players|
 
+# Map
+| responsibility         | collaborator|
+|--------------|-----------|
+|maintain GeoLocation of difference locations  |GeoLocation
+
+
+# Camera
+| responsibility         | collaborator|
+|--------------|-----------|
+|take the Photo| Photo|
+||Player|
+
+
+
 
 
 
