@@ -4,12 +4,12 @@
 | Responsibilities                 | Collaborators |
 | -------------------------------- | ------------- |
 | Scans a QRCode by using a camera | QRCode        |
-| Creates a post                   | Camera        |
+| Creates a post including a score | Camera        |
 | Deletes their post(s)            | Post          |
-| Updates their post(s)            | Comments      |
+| Updates their post(s)            |     |
 | Views posts                      | Server        |
 | Comments on posts                |               |
-| View other players               |               |
+| View other players' score history|               |
 
 
 
@@ -20,19 +20,8 @@
 | --------------------------------------- | ------------- |
 | Has editable unique human readable name | QRCode        |
 | Has an optional Photo                   | Photo         |
-| Has comments                            | Comment       |
+| Has comments                            |               |
 | generates visual image for QRCode       |               |
-
-
-
-
-# Comment
-
-| Responsibilities | Collaborators |
-| ---------------- | ------------- |
-| Made by Player   | Player        |
-| Made on post     | Post          |
-
 
 
 
@@ -42,7 +31,7 @@
 | ---------------- | ------------- |
 | Store players    | Players       |
 | Manages security | Post          |
-| Stores Posts     | Comment       |
+| Stores Posts     |     |
 | Stores Comments  | Photo         |
 
 
@@ -107,3 +96,44 @@
 | ------------------ | ------------- |
 | owns the project   | Server        |
 | Manages the server |               |
+
+
+
+
+# QRCode
+| Responsibilities                                                            |  Collaborators             |
+| ----------------------------------------------------------------------------| -------------------------- |
+| be hashed  by HashSystem in order to gain the score                         |  Player                    |
+| be scanned by Camera so there is a way to convey information about the code |  ScoringSystem             |
+| be analyzed by RankingList                                                  |  Camera                    |
+| be scored by ScoringSystem                                                  |  HashSystem                |
+
+
+#HashSystem
+| Responsibility                                              | Collaborator  |
+|-------------------------------------------------------------|---------------|
+| generate name for the QRcode                                | ScoringSystem |
+|  generate a visual image for the QRcode                     | QRCode        |
+| pass the hashed value to ScoringSystem                      |               |
+| hash the result from the scanned QRcode into a hashed value |               |
+
+
+#ScoringSystem
+| Responsibility                           | Collaborator  |
+|------------------------------------------|---------------|
+| transfer the hashed value into scores    | HashSystem    |
+|  match the score with the player account | PlayerAccount |
+|                                          |               |
+|                                          |               |
+
+#PlayerAccount
+| Responsibility                                                  | Collaborator |
+|-----------------------------------------------------------------|--------------|
+| interacts with Player                                           |  Player      |
+| has information about the player                                | Photo        |
+| keep record of Photos taken by the Player in different Location | Location     |
+| post comment to other players QRCode                            |              |
+
+
+
+
