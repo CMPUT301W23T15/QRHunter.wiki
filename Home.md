@@ -28,7 +28,7 @@ _Welcome to our team (CMPUT301W23T15) wiki!_
 4. Create a team.txt file about our old repo in doc/
 5. Send our URL to our course instructor
 ## Project Part2 - Preparation
-1. [Product backlog][(https://github.com/CMPUT301W23T15/QRHunter/blob/main/doc/product_backlog.md)](https://github.com/orgs/CMPUT301W23T15/projects/1)
+1. [Product backlog](https://github.com/CMPUT301W23T15/QRHunter/blob/main/doc/product_backlog.md)(https://github.com/orgs/CMPUT301W23T15/projects/1)
 2. [User Interface  and Storyboard Sequences]
 3. [CRC Cards](https://github.com/CMPUT301W23T15/QRHunter/wiki/Part-2:-CRC-Cards)
 ## Project Part3 - Half Way
