@@ -21,7 +21,7 @@
 | Has editable unique human readable name | QRCode        |
 | Has an optional Photo                   | Photo         |
 | Has comments                            |               |
-| generates visual image for QRCode       |               |
+| Generates visual image for QRCode       |               |
 
 
 
@@ -29,7 +29,7 @@
 
 | Responsibilities | Collaborators |
 | ---------------- | ------------- |
-| Store players    | Players       |
+| Stores players    | Players       |
 | Manages security | Post          |
 | Stores Posts     | Photo     |
 | Stores Comments  |         |
@@ -41,10 +41,10 @@
 
 | Responsibilities           | Collaborators |
 | -------------------------- | ------------- |
-| be scanned by Camera       | Player        |
-| has a score                | Score         |
-| be analyzed by RankingList | Camera        |
-| Calculate a SHA-256 hash   |               |
+| Be scanned by Camera       | Player        |
+| Has a score                | Score         |
+| Be analyzed by RankingList | Camera        |
+| Calculates a SHA-256 hash   |               |
 | Calculates a score         |               |
 
 
@@ -54,9 +54,9 @@
 
 | Responsibilities                         | Collaborators |
 | ---------------------------------------- | ------------- |
-| rank the players by score                | Player        |
-| rank the posts by distance to a location | Location      |
-| ranks posts by score                     |               |
+| Rank the players by score                | Player        |
+| Rank the posts by distance to a location | Location      |
+| Ranks posts by score                     |               |
 
 
 
@@ -65,7 +65,7 @@
 
 | Responsibilities                | Collaborators |
 | ------------------------------- | ------------- |
-| Maintain Location of difference | Location      |
+| Maintains Location of difference | Location      |
 
 
 
@@ -94,7 +94,7 @@
 
 | Responsibilities   | Collaborators |
 | ------------------ | ------------- |
-| owns the project   | Server        |
+| Owns the project   | Server        |
 | Manages the server |               |
 
 
@@ -103,36 +103,37 @@
 # QRCode
 | Responsibilities                                                            |  Collaborators             |
 | ----------------------------------------------------------------------------| -------------------------- |
-| be hashed  by HashSystem in order to gain the score                         |  Player                    |
-| be scanned by Camera so there is a way to convey information about the code |  ScoringSystem             |
-| be analyzed by RankingList                                                  |  Camera                    |
-| be scored by ScoringSystem                                                  |  HashSystem                |
+| Be hashed  by HashSystem in order to gain the score                         |  Player                    |
+| Be scanned by Camera so there is a way to convey information about the code |  ScoringSystem             |
+| Be analyzed by RankingList                                                  |  Camera                    |
+| Be scored by ScoringSystem                                                  |  HashSystem                |
 
 
 # HashSystem
 | Responsibility                                              | Collaborator  |
 |-------------------------------------------------------------|---------------|
-| generate name for the QRcode                                | ScoringSystem |
-|  generate a visual image for the QRcode                     | QRCode        |
-| pass the hashed value to ScoringSystem                      |               |
-| hash the result from the scanned QRcode into a hashed value |               |
+| Generates name for the QRcode                                | ScoringSystem |
+| Generates a visual image(Photo) for the QRcode               | QRCode        |
+| Passes the hashed value to ScoringSystem                     |  Photo        |
+| Hashes the result from the scanned QRcode into a hashed value|               |
 
 
 # ScoringSystem
 | Responsibility                           | Collaborator  |
 |------------------------------------------|---------------|
-| transfer the hashed value into scores    | HashSystem    |
-|  match the score with the player account | PlayerAccount |
+| Transfers the hashed value into scores   | HashSystem    |
+| Matches the score with the player account| PlayerAccount |
 |                                          |               |
 |                                          |               |
 
 # PlayerAccount
 | Responsibility                                                  | Collaborator |
 |-----------------------------------------------------------------|--------------|
-| interacts with Player                                           |  Player      |
-| has information about the player                                | Photo        |
-| keep record of Photos taken by the Player in different Location | Location     |
-| post comment to other players QRCode                            |              |
+| Interacts with Player                                           |  Player      |
+| Has information about the player                                | Photo        |
+| Keeps record of Photos taken by the Player in different Location| Location     |
+| Posts comment to other players QRCode                           |              |
+| Generates the php automatically|
 
 
 
