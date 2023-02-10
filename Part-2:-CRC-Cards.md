@@ -1,44 +1,109 @@
-# ScannableCode  
-
-| responsibility         | collaborator     | 
-|--------------|-----------|
-|be hashed  by HashSystem in order to gain the score|Player|
- |be scanned by Camera so there is a way to convey information about the code|Scoring System|
-|be analyzed by RankingList |Camera|
-|be scored by ScoringSystem |HashSystem|
-
-# ScoringSystem
-
-| responsibility         | collaborator     | 
-|--------------|-----------|
-|transfer the hashed value into scores |HashSystem|
-|match the score with the player account| PlayerAccount|
 
 # Player
-| responsibility         | collaborator|
-|--------------|-----------|
-|scan ScannableCode by using Camera, in order to add new ScannableCode to PlayerAccount|PlayerAccount
-|check scanned codes in the PlayerAccount|ScannableCode
-|remove scanned codes from the PlayerAccount|PlayerProfile
-|check the score in total or separately|Camera
-|check other players' PlayerProfile|
-|comment on Scannablecode of other players|
+
+| Responsibilities                 | Collaborators |
+| -------------------------------- | ------------- |
+| Scans a QRCode by using a camera | QRCode        |
+| Creates a post                   | Camera        |
+| Deletes their post(s)            | Post          |
+| Updates their post(s)            | Comments      |
+| Views posts                      | Server        |
+| Comments on posts                |               |
+| View other players               |               |
+
+
+
+
+# Post
+
+| Responsibilities                        | Collaborators |
+| --------------------------------------- | ------------- |
+| Has editable unique human readable name | QRCode        |
+| Has an optional Photo                   | Photo         |
+| Has comments                            | Comment       |
+| generates visual image for QRCode       |               |
+
+
+
+
+# Comment
+
+| Responsibilities | Collaborators |
+| ---------------- | ------------- |
+| Made by Player   | Player        |
+| Made on post     | Post          |
+
+
+
+
+# Server
+
+| Responsibilities | Collaborators |
+| ---------------- | ------------- |
+| Store players    | Players       |
+| Manages security | Post          |
+| Stores Posts     | Comment       |
+| Stores Comments  | Photo         |
+
+
+
+
+# QRCode
+
+| Responsibilities           | Collaborators |
+| -------------------------- | ------------- |
+| be scanned by Camera       | Player        |
+| has a score                | Score         |
+| be analyzed by RankingList | Camera        |
+| Calculate a SHA-256 hash   |               |
+| Calculates a score         |               |
+
+
+
+
+# RankingList
+
+| Responsibilities                         | Collaborators |
+| ---------------------------------------- | ------------- |
+| rank the players by score                | Player        |
+| rank the posts by distance to a location | Location      |
+| ranks posts by score                     |               |
+
+
+
 
 # Map
-| responsibility         | collaborator|
-|--------------|-----------|
-|maintain GeoLocation of difference locations  |GeoLocation
+
+| Responsibilities                | Collaborators |
+| ------------------------------- | ------------- |
+| Maintain Location of difference | Location      |
+
+
+
+
+# Location
+
+| Responsibilities                                      | Collaborators |
+| ----------------------------------------------------- | ------------- |
+| Stores the location of a photo                        | Post          |
+| Calcutes distance between itself and another location |               |
+
+
 
 
 # Camera
-| responsibility         | collaborator|
-|--------------|-----------|
-|take the Photo| Photo|
-||Player|
+
+| Responsibilities | Collaborators |
+| ---------------- | ------------- |
+| Scans a QR-Code  | QRCode        |
+| Takes a photo    | Photo         |
 
 
 
 
+# Owner
 
-
-
+| Responsibilities   | Collaborators |
+| ------------------ | ------------- |
+| owns the project   | Server        |
+| Manages the server |               |
