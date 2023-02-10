@@ -109,7 +109,7 @@
 | be scored by ScoringSystem                                                  |  HashSystem                |
 
 
-#HashSystem
+# HashSystem
 | Responsibility                                              | Collaborator  |
 |-------------------------------------------------------------|---------------|
 | generate name for the QRcode                                | ScoringSystem |
@@ -118,7 +118,7 @@
 | hash the result from the scanned QRcode into a hashed value |               |
 
 
-#ScoringSystem
+# ScoringSystem
 | Responsibility                           | Collaborator  |
 |------------------------------------------|---------------|
 | transfer the hashed value into scores    | HashSystem    |
@@ -126,7 +126,7 @@
 |                                          |               |
 |                                          |               |
 
-#PlayerAccount
+# PlayerAccount
 | Responsibility                                                  | Collaborator |
 |-----------------------------------------------------------------|--------------|
 | interacts with Player                                           |  Player      |
