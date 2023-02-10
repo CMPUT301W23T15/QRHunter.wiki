@@ -9,7 +9,7 @@ _Welcome to our team (CMPUT301W23T15) wiki!_
 |zwnathoo|[Zachary N](https://github.com/orgs/CMPUT301W23T15/people/thenack)|
 |gemmary|[GemmaryChang](https://github.com/orgs/CMPUT301W23T15/people/GemmaryChang)|         
 |ssoundar|[sarveshXrajan](https://github.com/orgs/CMPUT301W23T15/people/sarveshXrajan)|
-|rtabraha|[Rahul Abraham](https://github.com/orgs/CMPUT301W23T15/people/Raffle703)|
+|rtabraha|[Raffle703](https://github.com/orgs/CMPUT301W23T15/people/Raffle703)|
 |aswu|[AlvinSenWu](https://github.com/orgs/CMPUT301W23T15/people/AlvinSenWu)|
 |ncw1|[Eoljjang](https://github.com/orgs/CMPUT301W23T15/people/Eoljjang)|
 
