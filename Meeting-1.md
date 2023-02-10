@@ -9,7 +9,7 @@
 # Takeaways
 * We assigned work between ourselves for Project Part 2
 * Nathan and Sarvesh were tasked with storyboarding
-* Gemmary and Zachery were tasked with designing CRC
+* Gemmary and Zachary were tasked with designing CRC
 * Rahul and Alvin were tasked with designing product backlog
 * All were tasked with setting up and using the github repository
 # Discussion
