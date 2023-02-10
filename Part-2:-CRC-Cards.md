@@ -6,8 +6,8 @@
 | Scans a QRCode by using a camera | QRCode        |
 | Creates a post including a score | Camera        |
 | Deletes their post(s)            | Post          |
-| Updates their post(s)            |     |
-| Views posts                      | Server        |
+| Updates their post(s)            | Server    |
+| Views posts                      |        |
 | Comments on posts                |               |
 | View other players' score history|               |
 
