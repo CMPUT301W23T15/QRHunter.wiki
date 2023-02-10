@@ -31,8 +31,8 @@
 | ---------------- | ------------- |
 | Store players    | Players       |
 | Manages security | Post          |
-| Stores Posts     |     |
-| Stores Comments  | Photo         |
+| Stores Posts     | Photo     |
+| Stores Comments  |         |
 
 
 
