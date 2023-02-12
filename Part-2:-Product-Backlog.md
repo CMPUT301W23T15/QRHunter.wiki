@@ -3,8 +3,8 @@
 
 ##
 - Team decided and discussed Risk Level and Story Sizes and are labeled all respectively.
-- Risk Level is measured in Low, Medium, and High
+- Risk Level is measured in Low, Medium, and High. [Details](https://github.com/CMPUT301W23T15/QRHunter/wiki/User-Stories#calculating-story-point-size)
 - Story Sizes are measured in Small, Medium, Large, Extra Large
-- Measurements details can be referenced in [User Stories]()
+- Measurements details can be referenced in 
 
 
