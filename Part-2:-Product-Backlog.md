@@ -2,9 +2,12 @@
 [Reference to our Product Backlog](https://github.com/orgs/CMPUT301W23T15/projects/1)
 
 ##
-- Team decided and discussed Risk Level and Story Sizes and are labeled all respectively.
-- Risk Level is measured in Low, Medium, and High. 
-- Story Sizes are measured in Small, Medium, Large, and X-Large. [Further Details on Scoring](https://github.com/CMPUT301W23T15/QRHunter/wiki/User-Stories#calculating-story-point-size)
-- Measurements details can be referenced in 
+- Team decided and discussed Risk Level and Story Sizes and are labeled all respectively via consensus.
+- Risk Level is measured in Low, Medium, and High. [Further Details on Scoring Risk Levels.](https://github.com/CMPUT301W23T15/QRHunter/wiki/User-Stories#calculating-risk-level)
+- Story Sizes are measured in Small, Medium, Large, and X-Large. [Further Details on Scoring Story Sizes.](https://github.com/CMPUT301W23T15/QRHunter/wiki/User-Stories#calculating-story-point-size)
+- Team decided what will be completed by Part 3 -- Halfway Checkpoint on March 13, 2023 via consensus in To-do section of [Product Backlog](https://github.com/orgs/CMPUT301W23T15/projects/1).
+
+
+
 
 
