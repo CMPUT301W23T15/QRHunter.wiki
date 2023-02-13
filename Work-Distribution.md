@@ -9,7 +9,7 @@
 
 ## Gemmary
 * Contributed to designing and making CRC card 
-* Establish and configure the GitHub Wiki 
+* Established and configured the GitHub Wiki 
 * Remotely and in person communicated strongly with the team
 
 ## Nathan
