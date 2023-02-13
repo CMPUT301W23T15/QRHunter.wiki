@@ -25,9 +25,9 @@
 *
 
 ## Sarvesh
-*
-*
-*
+* Implemented 50% of the UI//UX in Figma
+* Worked on 50% of the storyboarding
+* Contributed to the UX structure
 
 ## Zachary
 * Create github org and repo
