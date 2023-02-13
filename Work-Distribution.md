@@ -3,9 +3,9 @@
 
 
 ## Alvin
-* 
-* 
-* 
+* Contributed in editing of Backlog and risk and story assessments
+* Created wiki page of backlog, detailing what is in the backlog and how to update as we proceed with project
+* Created wiki page of User stories detailing all user stories and proposed scoring systems used in estimate assessments 
 
 ## Gemmary
 * Contributed to designing and making CRC card 
