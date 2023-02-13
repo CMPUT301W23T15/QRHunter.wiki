@@ -20,9 +20,9 @@
 * Created the working team-space with Sarvesh.
 
 ## Rahul
-*
-*
-*
+* Contributed by creating Backlog and adding all the user stories.
+* Assessed all risk levels and story sizes.
+* Discussed improvements to the backlog with Alvin, and added more tags in the backlog to make sorting easier.
 
 ## Sarvesh
 * Implemented 50% of the UI//UX in Figma
