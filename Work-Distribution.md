@@ -17,6 +17,7 @@
 * Implemented 50% UI/UX in Figma.
 * Did 50% of the storyboarding.
 * Started prototyping (animations and interactions) the app in Figma.
+* Created the working team-space with Sarvesh.
 
 ## Rahul
 *
