@@ -31,7 +31,7 @@ _Welcome to our team (CMPUT301W23T15) wiki!_
 1. [Product backlog](https://github.com/CMPUT301W23T15/QRHunter/wiki/Part-2:-Product-Backlog)
 2. [User Interface  and Storyboard Sequences](https://github.com/CMPUT301W23T15/QRHunter/tree/main/doc)
 3. [CRC Cards](https://github.com/CMPUT301W23T15/QRHunter/wiki/Part-2:-CRC-Cards)
-4. [Work Distribution]
+4. [Work Distribution](https://github.com/CMPUT301W23T15/QRHunter/wiki/Work-Distribution#part-2)
 ## Project Part3 - Half Way
 
 ## Project Part4 - Final Checkpoint
