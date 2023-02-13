@@ -12,6 +12,7 @@
 - Acceptance Criteria will be referenced to [CRC cards Responsibilities](https://github.com/CMPUT301W23T15/QRHunter/wiki/Part-2:-CRC-Cards).
 
 # Issue Records
+- to be updated
 
 
 
