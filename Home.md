@@ -29,7 +29,7 @@ _Welcome to our team (CMPUT301W23T15) wiki!_
 5. Send our URL to our course instructor
 ## Project Part2 - Preparation
 1. [Product backlog](https://github.com/CMPUT301W23T15/QRHunter/wiki/Part-2:-Product-Backlog)
-2. [User Interface  and Storyboard Sequences](https://github.com/CMPUT301W23T15/QRHunter/tree/fc41e909fe0c8ca8342c3183c5c07498c8c08b9b/doc)
+2. [User Interface  and Storyboard Sequences](https://github.com/CMPUT301W23T15/QRHunter/tree/main/doc)
 3. [CRC Cards](https://github.com/CMPUT301W23T15/QRHunter/wiki/Part-2:-CRC-Cards)
 ## Project Part3 - Half Way
 
