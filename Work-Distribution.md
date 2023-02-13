@@ -8,9 +8,9 @@
 * Created wiki page of User stories detailing all user stories and proposed scoring systems used in estimate assessments 
 
 ## Gemmary
-* Contributed to designing and making CRC card 
-* Established and configured the GitHub Wiki 
-* Remotely and in person communicated strongly with the team
+* Contributed in the formation and advancement of the CRC card by participating in the design process and evaluating pertinent information and interactions
+* Established and organized the GitHub Wiki, including the creation of the required infrastructure and configuration of necessary settings to guarantee its proper functioning and ease of access
+* Maintained strong and effective communication with the team both remotely and in-person, including regular contact with the TA
 
 ## Nathan
 * Established the main UI/UX design language, assets, and styling.
