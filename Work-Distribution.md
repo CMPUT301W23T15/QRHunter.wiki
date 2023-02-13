@@ -16,7 +16,7 @@
 * Established the main UI/UX design language, assets, and styling.
 * Implemented 50% UI/UX in Figma.
 * Did 50% of the storyboarding.
-* Started prototyping the app in Figma.
+* Started prototyping (animations and interactions) the app in Figma.
 
 ## Rahul
 *
