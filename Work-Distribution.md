@@ -3,7 +3,7 @@
 
 
 ## Alvin
-* Contributed in editing of Backlog and risk and story assessments
+* Contributed in editing of Backlog and risk and story assessments, along with deciding what to release by next checkpoint
 * Created wiki page of backlog, detailing what is in the backlog and how to update as we proceed with project
 * Created wiki page of User stories detailing all user stories and proposed scoring systems used in estimate assessments 
 
