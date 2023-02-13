@@ -29,7 +29,7 @@
 *
 
 ## Zachary
-*
-*
-*
+* Create github org and repo
+* CRC cards with Gemmary
+* Build UI skeleton
 
