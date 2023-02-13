@@ -9,6 +9,7 @@
 - Also added in milestones when clicked on user story card.
 - Each card in the backlog contains all requirements of Story Size, Risk Level, possible assignees, and ability to add comments for revision.
 - Further Acceptance Criteria regarding implementation methods and unknowns will be updated, discussed, and revised by team members as we progress in the creation of each feature/story point below in Issue Records.
+- Acceptance Critera will be refered to [CRC cards]().
 
 # Issue Records
 
