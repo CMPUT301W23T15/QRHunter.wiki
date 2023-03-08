@@ -4,7 +4,7 @@ _Welcome to our team (CMPUT301W23T15) wiki!_
 
 ***
 # Team Introduction
-| CCID      |  Github Username   |
+| CCID      |  GitHub Username   |
 |-----------|-----------|
 |zwnathoo|[Zachary N](https://github.com/thenack)|
 |gemmary|[GemmaryChang](https://github.com/GemmaryChang)|         
