@@ -38,6 +38,14 @@ _Welcome to our team (CMPUT301W23T15) wiki!_
 3. [CRC Cards](https://github.com/CMPUT301W23T15/QRHunter/wiki/Part-2:-CRC-Cards)
 4. [Work Distribution](https://github.com/CMPUT301W23T15/QRHunter/wiki/Work-Distribution#part-2)
 ## Project Part 3 - Half Way
+1. Consistent Code base
+2. Code Documentation
+3. Test Cases
+4. UML Class Diagram
+5. Update Product Backlog
+6. Update User Interface Mockups and Storyboard Sequences
+7. Document Sprints
+8. Demonstration
 
 ## Project Part 4 - Final Checkpoint
 
