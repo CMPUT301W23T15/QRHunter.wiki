@@ -20,8 +20,12 @@
     * Gemma
   * Profile page
     * Sarvesh
-* Deliverables
+* New Deliverables
   * UML class diagram
+  * Sprint documentation
+  * Test Cases
+  * Codebase
+  * Code documentation
 # User Stories to Complete
 * As a player, I want a profile with a unique username and contact information.
 * As a player, I want to see the total number of QR codes that I have scanned.
