@@ -41,7 +41,7 @@ _Welcome to our team (CMPUT301W23T15) wiki!_
 1. Consistent Code base
 2. Code Documentation
 3. Test Cases
-4. UML Class Diagram
+4. [UML Class Diagram](https://github.com/CMPUT301W23T15/QRHunter/tree/main/doc/QRHunter_UML_diagram.png)
 5. Update Product Backlog
 6. Update User Interface Mockups and Storyboard Sequences
 7. Document Sprints
