@@ -29,5 +29,6 @@
 * As a player, I do not want to log into my application using a username and password as my device can identify me.
 * As a player, I want to search for other players by username.
 * As a player, I want to see game-wide high scores of all players.
+* As a player, I don’t want the actual code recorded. E.g., so I can scan and score my vaccine passport.
 
 
