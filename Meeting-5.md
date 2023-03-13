@@ -7,6 +7,7 @@
 * Rahul
 * Sarvesh
 
+# Takeaways
 * Need to start working on Part 3 Deliverables
 * No TA Feedback to address
 # Discussion
