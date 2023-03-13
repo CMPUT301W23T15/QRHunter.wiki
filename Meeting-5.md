@@ -7,5 +7,20 @@
 * Rahul
 * Sarvesh
 # Takeaways
-*
+* Need to start working on Part 3 Deliverables
+* No TA Feedback to address
 # Discussion
+* Finish around half the user stories
+  * All
+* Document code base
+  * All
+* Test code base
+  * Alvin
+* Create a UML class diagram
+  * Gemma, Sarvesh, Rahul
+* Update User Interface Mockups and Storyboard Sequences
+  * Nathan, Sarvesh
+* Document Sprints
+  * Rahul
+* Update Product Backlog
+  * All
