@@ -42,6 +42,7 @@ _Welcome to our team (CMPUT301W23T15) wiki!_
 2. Code Documentation
 3. Test Cases
 4. [UML Class Diagram](https://github.com/CMPUT301W23T15/QRHunter/blob/main/doc/QRHunter-UML%20diagram.png)
+[UML Class Diagram high quality version](https://github.com/CMPUT301W23T15/QRHunter/blob/main/doc/QRHunter-UML%20diagram%20(2).png) Click here  if the first one is not clear enough to check
 5. Update Product Backlog
 6. Update User Interface Mockups and Storyboard Sequences
 7. Document Sprints
