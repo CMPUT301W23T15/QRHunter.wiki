@@ -7,5 +7,21 @@
 * Rahul
 * Sarvesh
 # Takeaways
-*
+* 
 # Discussion
+* Individual Pages to complete
+  * Summary page
+    * Rahul
+  * Search page
+    * Nathan
+  * Scanning page
+    * Gemma
+  * Ranking page
+    * Gemma
+  * Profile page
+    * Sarvesh
+  * Home page
+    * Zach
+* Deliverables
+  *
+
