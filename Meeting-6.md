@@ -23,5 +23,5 @@
   * Profile page
     * Sarvesh
 * Deliverables
-  *
+  * UML class diagram
 
