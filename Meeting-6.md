@@ -6,7 +6,7 @@
 * Nathan
 * Rahul
 * Sarvesh
-# Takeaways
+
 * 
 # Discussion
 * Individual Pages to complete
