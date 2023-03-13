@@ -10,6 +10,8 @@
 * 
 # Discussion
 * Individual Pages to complete
+  * Home page
+    * Zach
   * Summary page
     * Rahul
   * Search page
@@ -20,8 +22,6 @@
     * Gemma
   * Profile page
     * Sarvesh
-  * Home page
-    * Zach
 * Deliverables
   *
 
