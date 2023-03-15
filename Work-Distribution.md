@@ -18,6 +18,9 @@
 * Did 50% of the storyboarding.
 * Started prototyping (animations and interactions) the app in Figma.
 * Created the working team-space with Sarvesh.
+* (new) Did the main XML implementation + UI
+* (new) Did the view-adapter for the summary page of QR codes.
+* (new) Did the search for other players page (search feature) and UI (built view-adapter).
 
 ## Rahul
 * Contributed by creating Backlog and adding all the user stories.
