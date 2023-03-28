@@ -49,7 +49,13 @@ _Welcome to our team (CMPUT301W23T15) wiki!_
 8. Demonstration
 
 ## Project Part 4 - Final Checkpoint
-
+1. Finish user stories and documentation
+2. Finish testing
+3. Update UML
+4. Update Product Backlog
+5. Update User Interface Mockups and Storyboard Sequences
+6. Document Sprints
+7. Prepare presentation
 ***
 # Acknowledgement
 
