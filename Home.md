@@ -24,6 +24,7 @@ _Welcome to our team (CMPUT301W23T15) wiki!_
 
 ***
 # Project Milestones
+1. [Work Distribution](https://github.com/CMPUT301W23T15/QRHunter/wiki/Work-Distribution#part-2)
 ## Project Part 0
 1. Set up our team
 ## Project Part 1
@@ -36,7 +37,6 @@ _Welcome to our team (CMPUT301W23T15) wiki!_
 1. [Product backlog](https://github.com/CMPUT301W23T15/QRHunter/wiki/Part-2:-Product-Backlog)
 2. [User Interface  and Storyboard Sequences](https://github.com/CMPUT301W23T15/QRHunter/tree/main/doc)
 3. [CRC Cards](https://github.com/CMPUT301W23T15/QRHunter/wiki/Part-2:-CRC-Cards)
-4. [Work Distribution](https://github.com/CMPUT301W23T15/QRHunter/wiki/Work-Distribution#part-2)
 ## Project Part 3 - Half Way
 1. Consistent Code base
 2. Code Documentation
