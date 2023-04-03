@@ -35,6 +35,7 @@
 * (P4) Major bug fixing, properly passing data around the app.
 * (P4) Worked on coordinate system.
 * (P4) Implementing QOL features (non user-story) such as deleting comments, deleting QR codes, UI features, etc.
+* (P4) Implemented all the list adapters for displaying data from FireStore.
 
 ## Rahul
 * (P2) Contributed by creating Backlog and adding all the user stories.
