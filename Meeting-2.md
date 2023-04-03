@@ -6,6 +6,7 @@
 * Nathan
 * Rahul
 * Sarvesh
-# Takeaways
-*
+
 # Discussion
+* Updated TA on current progress.
+* Asked for feedback and clarification on tasks.
