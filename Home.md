@@ -17,12 +17,14 @@ _Welcome to our team (CMPUT301W23T15) wiki!_
 # Team Meetings and Sprint Planning
 1. [Meeting 1](https://github.com/CMPUT301W23T15/QRHunter/wiki/Meeting-1) - 02/07/2023 - Group meeting
 2. [Meeting 2](https://github.com/CMPUT301W23T15/QRHunter/wiki/Meeting-2) - 02/08/2023 - TA meeting
-3. [Meeting 3](https://github.com/CMPUT301W23T15/QRHunter/wiki/Meeting-3) - 02/10/202 - Group meeting
+3. [Meeting 3](https://github.com/CMPUT301W23T15/QRHunter/wiki/Meeting-3) - 02/10/2023 - Group meeting
 4. [Meeting 4](https://github.com/CMPUT301W23T15/QRHunter/wiki/Meeting-4) - 02/14/2023 - TA meeting
 5. [Meeting 5](https://github.com/CMPUT301W23T15/QRHunter/wiki/Meeting-5) - 02/28/2023 - First sprint meeting for half way checkpoint
 6. [Meeting 6](https://github.com/CMPUT301W23T15/QRHunter/wiki/Meeting-6) - 03/07/2023 - Second sprint meeting for half way checkpoint
-7. [Meeting 7](https://github.com/CMPUT301W23T15/QRHunter/wiki/Meeting-7)
-
+7. [Meeting 7](https://github.com/CMPUT301W23T15/QRHunter/wiki/Meeting-7) - 03/14/2023 - TA meeting
+8. [Meeting 8](https://github.com/CMPUT301W23T15/QRHunter/wiki/Meeting-8) - 03/22/2023 - TA meeting
+9. [Meeting 9](https://github.com/CMPUT301W23T15/QRHunter/wiki/Meeting-9) - 03/31/2023 - TA meeting
+10. [Meeting 10](https://github.com/CMPUT301W23T15/QRHunter/wiki/Meeting-10) - 04/08/2023 - Final Group Meeting
 ***
 # Project Milestones
 [Work Distribution](https://github.com/CMPUT301W23T15/QRHunter/wiki/Work-Distribution#part-2)
