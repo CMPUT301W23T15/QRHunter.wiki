@@ -50,6 +50,7 @@
 * (P2) Implemented 50% of the UI//UX in Figma
 * (P2) Worked on 50% of the storyboarding
 * (P2) Contributed to the UX structure
+* (P3) Edit function in profile page
 * (P3) UML
 * (P4) Name generator.
 * (P4) Visual representation generator for QR code, and profile picture.
