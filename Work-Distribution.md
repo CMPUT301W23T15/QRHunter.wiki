@@ -1,5 +1,5 @@
 *** 
-# Part 2
+# Legend:
 
 
 ## Alvin
