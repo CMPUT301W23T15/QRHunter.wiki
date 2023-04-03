@@ -24,7 +24,7 @@ _Welcome to our team (CMPUT301W23T15) wiki!_
 
 ***
 # Project Milestones
-1. [Work Distribution](https://github.com/CMPUT301W23T15/QRHunter/wiki/Work-Distribution#part-2)
+[Work Distribution](https://github.com/CMPUT301W23T15/QRHunter/wiki/Work-Distribution#part-2)
 ## Project Part 0
 1. Set up our team
 ## Project Part 1
