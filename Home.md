@@ -58,7 +58,6 @@ _Welcome to our team (CMPUT301W23T15) wiki!_
 7. Prepare presentation
 ***
 # Acknowledgement
-On Treaty 6 territory
 
 
 
