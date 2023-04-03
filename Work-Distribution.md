@@ -8,6 +8,10 @@
 * (P2) Contributed in editing of Backlog and risk and story assessments, and deciding what to release by next checkpoint
 * (P2) Created wiki page of backlog, detailing what is in the backlog and how to update as we proceed with project
 * (P2) Created wiki page of User stories detailing all user stories and proposed scoring systems used in estimate assessments 
+* (P3) Added Firebase testing.
+* (P3/4) Updated: Intent, UI, Flow testing.
+* (P3/4) Updated / Added: More Unit Testing.
+* (P4) Coordinate system for "add post".
 
 ## Gemmary
 * (P2) Contributed in the formation and advancement of the CRC card by participating in the design process and evaluating pertinent information and interactions
