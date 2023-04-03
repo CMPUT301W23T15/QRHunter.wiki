@@ -1,6 +1,10 @@
 *** 
 # Legend:
-
+* (P0) -> Part 0
+* (P1) -> Part 1
+* (P2) -> Part 2
+* (P3) -> Part 3
+* (P4) -> Part 4
 
 ## Alvin
 * Contributed in editing of Backlog and risk and story assessments, and deciding what to release by next checkpoint
