@@ -18,6 +18,7 @@
 * (P2) Contributed in the formation and advancement of the CRC card by participating in the design process and evaluating pertinent information and interactions
 * (P2) Established and organized the GitHub Wiki, including the creation of the required infrastructure and configuration of necessary settings to guarantee its proper functioning and ease of access
 * (P2) Maintained strong and effective communication with the team both remotely and in-person, including regular contact with the TA
+* (P3) UML
 * (P4) Leaderboards
 * (P4) Camera activity
 * (P4) Scan activity
@@ -39,11 +40,16 @@
 * (P2) Contributed by creating Backlog and adding all the user stories.
 * (P2) Assessed all risk levels and story sizes.
 * (P2) Discussed improvements to the backlog with Alvin, and added more tags in the backlog to make sorting easier.
+* (P3) Made summary-page logic.
+* (P3) UML
+* (P4) Made leaderboard for total-amount of QR codes.
+* (P4) Helped with code re-factoring.
 
 ## Sarvesh
 * (P2) Implemented 50% of the UI//UX in Figma
 * (P2) Worked on 50% of the storyboarding
 * (P2) Contributed to the UX structure
+* (P3) UML
 * (P4) Name generator.
 * (P4) Visual representation generator for QR code, and profile picture.
 * (P4) Fixing major bugs, implementing QOL features.
