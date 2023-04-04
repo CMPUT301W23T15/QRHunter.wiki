@@ -26,7 +26,7 @@
 * (P4) Add Post to Firebase functionality
 * (P4) Major bug fixing, properly passing data around the app.
 * (P4) Implemented PlayerAdapter for displaying data from FireStore.
-* (P4) Complete the flow and functionalities of scan -> take photo -> add post -> database/homepage
+* (P4) Complete the major flow and functionalities of scan -> take photo -> add post -> database/homepage
 
 
 ## Nathan
