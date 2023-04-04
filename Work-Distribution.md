@@ -21,9 +21,13 @@
 * (P3) UML
 * (P3) Camera activity
 * (P3) Built some of the prototype XML files
-* (P4) Leaderboards
+* (P4) Implementing Leaderboards and the Ranking System
 * (P4) Scan activity
 * (P4) Add Post to Firebase functionality
+* (P4) Major bug fixing, properly passing data around the app.
+* (P4) Implemented PlayerAdapter for displaying data from FireStore.
+* (P4) Complete the flow and functionalities of scan -> take photo -> add post -> database/homepage
+
 
 ## Nathan
 * (P2) Established the main UI/UX design language, assets, and styling.
