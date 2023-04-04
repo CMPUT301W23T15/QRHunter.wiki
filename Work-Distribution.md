@@ -22,6 +22,7 @@
 * (P4) Leaderboards
 * (P4) Camera activity
 * (P4) Scan activity
+* (P4) Add Post to Firebase functionality
 
 ## Nathan
 * (P2) Established the main UI/UX design language, assets, and styling.
