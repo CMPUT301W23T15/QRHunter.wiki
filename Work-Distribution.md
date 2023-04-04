@@ -19,8 +19,9 @@
 * (P2) Established and organized the GitHub Wiki, including the creation of the required infrastructure and configuration of necessary settings to guarantee its proper functioning and ease of access
 * (P2) Maintained strong and effective communication with the team both remotely and in-person, including regular contact with the TA
 * (P3) UML
+* (P3) Camera activity
+* (P3) Built some of the prototype XML files
 * (P4) Leaderboards
-* (P4) Camera activity
 * (P4) Scan activity
 * (P4) Add Post to Firebase functionality
 
